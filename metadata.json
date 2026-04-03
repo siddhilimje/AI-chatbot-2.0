@@ -1,0 +1,5 @@
+{
+  "name": "AI Travel Companion",
+  "description": "A full-stack AI-powered travel planner that generates itineraries, budget breakdowns, and hotel suggestions.",
+  "requestFramePermissions": []
+}

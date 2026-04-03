@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply antialiased text-slate-900 bg-[#f8fafc];
+  }
+}
+
+/* Custom Prose-like styles for the chat bubbles */
+.prose h1 { @apply text-2xl font-black mb-6 mt-2 text-slate-900 tracking-tight; }
+.prose h2 { @apply text-xl font-extrabold mb-4 mt-6 border-b-2 border-slate-100 pb-2 text-slate-800 flex items-center gap-2; }
+.prose h3 { @apply text-lg font-bold mb-3 mt-4 text-slate-800; }
+.prose p { @apply mb-4 last:mb-0 text-slate-600 leading-relaxed; }
+.prose ul { @apply list-none pl-0 mb-6 space-y-3; }
+.prose ul li { @apply relative pl-6 before:content-[''] before:absolute before:left-0 before:top-[0.6em] before:w-1.5 before:h-1.5 before:bg-blue-500 before:rounded-full; }
+.prose ol { @apply list-decimal pl-6 mb-6 space-y-2 text-slate-600; }
+.prose li { @apply mb-1; }
+.prose strong { @apply font-bold text-blue-600; }
+.prose blockquote { @apply border-l-4 border-blue-100 bg-blue-50/30 px-6 py-4 rounded-r-xl italic my-6 text-slate-700 shadow-sm; }
+.prose code { @apply bg-slate-100 px-1.5 py-0.5 rounded text-xs font-mono text-blue-600 font-bold; }
+
+/* Table Styles */
+.prose table { @apply w-full border-collapse mb-8 mt-4 text-sm overflow-hidden rounded-xl; }
+.prose th { @apply bg-slate-50 border-b border-slate-200 px-4 py-3 text-left font-black text-slate-500 uppercase tracking-widest text-[10px]; }
+.prose td { @apply border-b border-slate-50 px-4 py-3 text-slate-600 font-medium; }
+.prose tr:last-child td { @apply border-b-0; }
+.prose tr:nth-child(even) { @apply bg-slate-50/30; }
+
+/* User message specific overrides */
+.prose-invert h1, .prose-invert h2, .prose-invert h3, .prose-invert p, .prose-invert li { @apply text-white; }
+.prose-invert h2 { @apply border-blue-400/30; }
+.prose-invert strong { @apply text-white underline decoration-blue-300 underline-offset-4 decoration-2; }
+.prose-invert code { @apply bg-blue-500/50 text-white border border-blue-400/30; }
+.prose-invert ul li::before { @apply bg-white; }
+
+/* User message specific overrides */
+.prose-invert h1, .prose-invert h2, .prose-invert h3, .prose-invert p, .prose-invert li { @apply text-white; }
+.prose-invert strong { @apply text-white underline decoration-blue-300 underline-offset-2; }
+.prose-invert code { @apply bg-blue-500 text-white; }
+.prose-invert border-slate-100 { @apply border-blue-500; }
